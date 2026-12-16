@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-super-powers",
+  "description": "Personal marketplace of Claude Code plugins: skills, agents, hooks and MCP servers",
+  "owner": {
+    "name": "Antonio Basileo"
+  },
+  "plugins": [
+    {
+      "name": "the-fellowship-of-the-ring",
+      "source": "./plugins/the-fellowship-of-the-ring",
+      "description": "A team of agents led by gandalf: aragorn develops, boromir tests and builds, legolas reviews security, gimli commits and pushes with your approval"
+    }
+  ]
+}
